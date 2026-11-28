@@ -1,8 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=MARTOPO%20STUDIO&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Systems%2C%20AI%20%26%20Modding%20Developer%20Building%20Practical%20Software%20in%20Rust%2C%20Code%2C%20Systems%20%26%20Hardware%20Tinkerer.%20Java%20%26%20C%2B%2B%20&descSize=18&descAlignY=55&textBg=false"/>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm MELVIN!</h1>
+<h3 align="center">Systems, AI & Modding Developer Building Practical Software in Rust, Code, Systems & Hardware Tinkerer Java & C++ </h3>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=V!N">
-    <img src="https://komarev.com/ghpvc/?username=V!N&label=Profile%20views&color=00FFFF&style=flat-square" alt="V!N's profile views" />
+  <a href="https://komarev.com/ghpvc/?username=MartopoStudio">
+    <img src="https://komarev.com/ghpvc/?username=MartopoStudio&label=Profile%20views&color=00FFFF&style=flat-square" alt="MartopoStudio's profile views" />
   </a>
 </p>
 
@@ -25,13 +26,13 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/V!N">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=V!N&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="V!N's GitHub Stats" />
+  <a href="https://github.com/MartopoStudio">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MartopoStudio&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="MartopoStudio's GitHub Stats" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=V!N&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="V!N's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=MartopoStudio&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="MartopoStudio's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=V!N&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="MARTOPO STUDIO's GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=MartopoStudio&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="MELVIN!'s GitHub Trophies" />
 </p>
 
 
@@ -53,14 +54,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/V!N">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=V!N&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
+  <a href="https://github.com/MartopoStudio">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MartopoStudio&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="mailto:caffruss@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="MARTOPO STUDIO's Email"/></a>
+  <a href="mailto:caffruss@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="MELVIN!'s Email"/></a>
 </p>
 
 <p align="center">
